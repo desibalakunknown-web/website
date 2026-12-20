@@ -1,0 +1,191 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: url("./back.jpg") ;
+    color: #694A85;
+    overflow-x: hidden;
+    font-family: "Poppins", Arial, sans-serif;
+}
+.allstar {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    min-height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+.star {
+    position: absolute;
+    font-size: 25px;
+    color: #FFFDFE;
+    opacity: .7;
+    text-shadow: 0 0 8px #E9DFFF, 0 0 16px #DCCBFF;
+    animation: star 2s ease-in-out infinite;
+}
+@keyframes star {
+    0%, 100% {
+        color: #a869df;opacity: .2; filter: brightness(1.9); }
+    50% { color: #9853d4;
+        opacity: .9; filter: brightness(1.9); }
+}
+.header, #colour, #our-memories { position: relative; z-index: 1; }
+.header {
+    width: 100%;
+    min-height: 340px;
+    padding: 48px 20px 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 14px;
+}
+.header p {
+    margin: 0;
+    color: #9276AC;
+    font-size: 20px;
+    font-weight: 550;
+    letter-spacing: 2px;
+}
+.header h1 {
+    margin: 0;
+    color: #694A85;
+    font: 600 clamp(42px, 6vw, 64px)/1.1 "Cormorant Garamond", Georgia, serif;
+    letter-spacing: -1px;
+}
+.header p:nth-of-type(2) {
+    font: 550 22px "Cormorant Garamond", Georgia, serif;
+    letter-spacing: 1px;
+}
+.header p:nth-of-type(3) { margin-top: 2px; color: white; font-size: 22px; letter-spacing: 2px; }
+.header a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 11px 22px;
+    border-radius: 50px;
+    background: white;
+    color: #694A85;
+    font-size: 16px;
+    font-weight: 550;
+    text-decoration: none;
+    transition: .3s ease;
+}
+.header a:hover { background: #694A85; color: white; transform: translateY(-2px); }
+
+#colour {
+    position: relative;
+    width: min(100%, 1500px);
+    margin: 45px auto 0;
+    padding: 45px 28px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(197, 157, 221, .88);
+    border-radius: 36px;
+}
+#our-story { width: 100%; text-align: center; }
+#our-story > p:first-child { margin: 0 0 12px; color: #733096; font-size: 18px; letter-spacing: 2px; }
+#our-story > h2 {
+    margin: 0;
+    color: #532073;
+    font: italic 700 clamp(34px, 5vw, 50px) "Playfair Display", Georgia, serif;
+}
+#our-story > p:nth-of-type(2) {
+    margin: 10px 0 28px;
+    color: #695679;
+    font: italic clamp(16px, 2.5vw, 22px) "Playfair Display", Georgia, serif;
+    letter-spacing: 1px;
+}
+.memory-card { display: flex; justify-content: center; align-items: center; margin: 25px auto 0; }
+.polaroid {
+    width: min(100%, 850px);
+    padding: 16px 16px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: #fffaff;
+    border: 1px solid rgba(105, 74, 133, .15);
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(74, 39, 96, .18);
+    animation: divyanshu 2s ease-in-out infinite ;
+}
+@keyframes divyanshu {
+    0%, 100% { width: 1000px;
+         }
+    50% { width: 1030px;}
+}
+.polaroid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.polaroid h2 {
+    margin: 18px 0 8px;
+    color: #532073;
+    font: italic 28px "Playfair Display", Georgia, serif;
+}
+.polaroid p {
+    margin: 0;
+    color: #695679;
+    font: 17px/1.7 "Playfair Display", Georgia, serif;
+}
+.flower {
+    position: absolute;
+    left: 0px;
+    top: 50%;
+    width: 720px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+.flower img { display: block; width: 100%; height: auto; }
+
+#our-memories {
+    width: min(94%, 1200px);
+    min-height: 600px;
+    margin:  auto 80px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 36px;
+}
+#our-memories p {
+    margin: 10px 0 12px;
+    color: #744395;
+    font: 550 18px "Playfair Display", Georgia, serif;
+    letter-spacing: 1px;
+}
+#our-memories h2 {
+    margin: 0;
+    color: #702E9A;
+    font: italic 700 clamp(34px, 5vw, 50px) "Playfair Display", Georgia, serif;
+    letter-spacing: 2px;
+}
+#our-memories img {
+    display: block;
+    width: min(100%, 1000px);
+    height: auto;
+    margin-top: -120px;
+    border-radius: 14px;
+    object-fit: contain;
+}
+@media (max-width: 700px) {
+    .header { min-height: auto; padding: 55px 18px 35px; }
+    .header p { font-size: 15px; letter-spacing: 1px; }
+    .header p:nth-of-type(2) { font-size: 18px; }
+    #colour { width: 94%; padding: 35px 16px; margin-top: 20px; }
+    .flower { display: none; }
+    .polaroid { padding: 10px 10px 20px; }
+    .polaroid p { font-size: 15px; }
+    #our-memories { min-height: auto; margin-top: 35px; }
+}
