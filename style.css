@@ -1,0 +1,203 @@
+body {
+    background: url('./back.jpg') ;
+    background-size: cover;
+    animation: background 10s infinite ;
+   
+    
+
+}
+
+
+
+
+
+
+
+
+
+.star{
+    font-size: 25px;
+    opacity: 0.7;
+    position: absolute;
+    animation: star 1s infinite;
+    animation-timing-function: ease-in-out;
+    top: 50px;
+    left: 100px;
+    color: #FFFDFE;
+    text-shadow: 0 0 8px #E9DFFF, 0 0 16px #DCCBFF;
+
+
+}
+    
+
+@keyframes star {
+    0% { opacity: 0.1;}
+    50% { opacity: 0.8; 
+    font-size: 20px;
+    }
+    100% { opacity: 0.1;   }
+    0% { filter: brightness(3);}
+    50% { filter: brightness(0.5);}
+    100% { filter: brightness(3);}
+
+}
+
+
+
+
+.header p{
+    font-size: 22px;
+    color:#9276AC;
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Poppins Medium', Courier, monospace;
+    font-weight: 550;
+    letter-spacing: 2px;
+}
+.header h1{
+    font-size: 50px;
+    color:#694A85;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Cormorant Garamond', Courier, monospace;
+    font-weight: 550;
+    letter-spacing: -3px;
+}
+
+
+.header a{ 
+    display: inline-block;
+    position: absolute;
+    margin:  auto;
+    margin-top: 30px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color:white;
+    color: #694A85;
+    border: none;
+    border-radius:50px;;
+    cursor: pointer;
+    font-family: 'Poppins Medium', Courier, monospace;
+    
+    font-weight: 550;
+    letter-spacing: 0px;
+    text-decoration: none;
+    left: 640px;
+
+    
+
+}
+
+.header a:hover{
+    background-color: #694A85;
+    color:white;
+    transition: 0.5s;
+    transform: scale(1.1);
+}
+#colour{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    background-color: #C59DDD;
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+    
+    
+}
+
+#our-story p{
+    font-size: 22px;
+    color:#733096;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Cormorant aramond', Courier, monospace;
+    font-weight: 550;
+    letter-spacing: 2px;
+}
+
+#our-story h2{
+    font-size: 50px;
+    color:#532073;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Playfair Display';
+    font-weight: 550;
+    letter-spacing: 1px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.memory-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.memory-card img{
+    margin-top: -50px;
+    width: 1200px;
+    height: 600px;
+    cursor: pointer;
+    position: relative;
+}
+
+
+.flower{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    width:20%;
+    height: 100%;
+    left: 90px;
+    right: 40px;
+
+}
+#our-memories{
+    display: flex;
+    justify-content: cnter;
+    align-items: center;
+    margin-top: 50px;
+    flex-direction: column;
+    width: 1500px;
+    height: 800px;
+    
+    border-radius: 50px;
+    
+    
+}
+#our-memories p{
+    
+    font-size: 20px;
+    color:#744395;
+    text-align: center;
+    margin-top: 40px;
+    font-family: 'Playfair Display';
+    font-weight: 550;
+    letter-spacing: 1px;
+   
+}
+    
+    
+#our-memories h2{
+    font-size: 50px;
+    color:#702E9A;
+    text-align: center;
+    margin-top: 0px;
+    font-family: 'Playfair Display';
+    font-weight: 550;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+#our-memories img{
+   
+    width: 1200px;
+    height: 800px;
+    cursor: pointer;
+    position: relative;
+}
